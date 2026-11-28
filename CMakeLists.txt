@@ -20,7 +20,7 @@ else()
     set(QT_PATH   "${LIBS_ROOT}/qt-6.12.0-static-gcc")
 endif()
 
-set(IMGUI_PATH    "${LIBS_ROOT}/imgui-1.93.0")
+set(IMGUI_PATH    "${LIBS_ROOT}/imgui-1.93.1")
 set(IMPLOT3D_PATH "${LIBS_ROOT}/implot3d-0.5")
 set(GLAD_PATH     "${LIBS_ROOT}/glad-0.1.36/opengl-3.3")
 
